@@ -1,0 +1,9 @@
+work/
+*.wlf
+*.vcd
+*.log
+transcript
+modelsim.ini
+vsim.dbg
+wlft*
+sim/
