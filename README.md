@@ -115,23 +115,6 @@ The FIFO is filled with values from `00` to `0F`. The `full` flag is asserted at
 - Visual Studio Code
 - Questa/ModelSim
 
-## How to Run
-
-```tcl
-vlog rtl/synchronous_fifo.v
-vlog tb/synchronous_fifo_tb.v
-vsim synchronous_fifo_tb
-add wave -r /*
-run -all
-```
-
-## Expected Result
-
-```text
-FAIL COUNT = 0
-ALL TESTS PASSED
-```
-
 ## Author
 
 Pham Minh Thang
